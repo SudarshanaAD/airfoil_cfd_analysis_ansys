@@ -1,0 +1,17 @@
+📁 /images
+    - cl_vs_iteration.png
+    - pressure_contour_1.png
+    - velocity_contour.png
+
+📁 /docs
+    - README.md
+    - simulation_log.md
+    - references.md
+
+📁 /geometry
+    - airfoil_geometry.stp
+    - mesh_quality_report.txt
+
+📁 /results
+    - lift_drag_coefficients.csv
+    - residuals_plot.png
